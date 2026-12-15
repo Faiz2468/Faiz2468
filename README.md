@@ -1,13 +1,14 @@
 # Ahmad Faiz
 
-Final-year Information Technology student in Malaysia, building a foundation in cloud infrastructure and DevOps. I'm seeking an internship where I can learn from experienced engineers and contribute to real systems.
+Final-year Bachelor of Internet of Things (IoT) student in Malaysia, building hands-on cloud infrastructure experience toward AWS, Azure and DevOps roles. I'm seeking an internship where I can learn from experienced engineers and contribute to real systems.
 
 ## Focus areas
 
-- **Cloud platforms:** AWS and Azure services (S3, IAM, VPC, EC2, Blob Storage), practised on local emulators
-- **Infrastructure as code:** Terraform and CloudFormation
+- **Cloud platforms:** AWS and Azure services (VPC, EC2, ALB, Auto Scaling, RDS, S3, IAM, Blob Storage), practised on local emulators
+- **Infrastructure as code:** Terraform and CloudFormation, with automated tests and policy checks
 - **Containers and orchestration:** Docker, Kubernetes, Helm
-- **CI/CD and security:** GitHub Actions with automated testing and security scanning
+- **CI/CD and security:** GitHub Actions with automated testing, security scanning (Trivy, tfsec, Checkov) and signed images
+- **Configuration and automation:** Ansible, Python (boto3), Linux
 - **Reliability:** backup, recovery and documentation
 
 ## Approach
@@ -16,10 +17,11 @@ I learn by building. My projects run on free tooling and local emulators, which 
 
 ## Selected work
 
+- [aws-three-tier-terraform](https://github.com/Faiz2468/aws-three-tier-terraform): a multi-AZ three-tier AWS stack (VPC with public, app and database subnets, NAT, ALB, Auto Scaling group, encrypted multi-AZ PostgreSQL RDS) as four reusable Terraform modules, with `terraform test` suites and OPA/Conftest policy checks in CI, run on a local AWS emulator, with design limits documented
 - [mock-aws-terraform-infra](https://github.com/Faiz2468/mock-aws-terraform-infra): Terraform modules for a mock AWS environment, with `terraform test` suites and CI that runs formatting, validation, tests, linting and security scans (tfsec and Checkov policy-as-code) on every pull request, with every accepted risk documented in the code, plus a documented recovery drill
-- [loki-grafana-logging](https://github.com/Faiz2468/loki-grafana-logging): a local logging and monitoring stack on Docker Compose, with Grafana Alloy collecting container logs into Loki, a Grafana dashboard and alert rule provisioned from code, and a GitHub Actions pipeline that builds, Trivy-scans and publishes the app image to GHCR
-- [k8s-demo-api](https://github.com/Faiz2468/k8s-demo-api): a containerised API deployed to Kubernetes with Helm, with image scanning and a smoke test in CI
-- [azure-azurite-demo](https://github.com/Faiz2468/azure-azurite-demo): a basic Azure Blob Storage workflow run against a local emulator
+- [k8s-demo-api](https://github.com/Faiz2468/k8s-demo-api): a containerised API deployed to Kubernetes with Helm, with image scanning and a smoke test in CI, monitored with Prometheus and Grafana
+
+More projects (container supply-chain security, logging and alerting, serverless on Cloudflare, Azure) are pinned below.
 
 ## Contact
 
